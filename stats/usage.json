@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26T20:10:01Z",
+  "updated": "2026-12-27T20:42:52Z",
   "image": "ghcr.io/matda59/choresrewards",
   "repo": "matda59/ChoresRewards",
   "pulls": {
-    "total": 7123,
+    "total": 7159,
     "daily": [
       {
         "date": "2026-08-28",
@@ -487,13 +487,17 @@
       },
       {
         "date": "2026-12-26",
-        "count": 28
+        "count": 34
+      },
+      {
+        "date": "2026-12-27",
+        "count": 30
       }
     ]
   },
   "installs": {
-    "total": 36,
-    "checkins": 790,
+    "total": 37,
+    "checkins": 801,
     "history": [
       {
         "date": "2026-09-27",
@@ -924,6 +928,11 @@
         "date": "2026-12-26",
         "installs": 36,
         "checkins": 790
+      },
+      {
+        "date": "2026-12-27",
+        "installs": 37,
+        "checkins": 801
       }
     ]
   },
